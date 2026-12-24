@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t d">
-  <title id="t">Егор Петров — веб- и продуктовый разработчик</title>
-  <desc id="d">Баннер профиля: лендинги, CRM-системы, Telegram-боты и мини-приложения. Справа — терминал с профилем и статусом ONLINE.</desc>
+  <title id="t">Egor Petrov — web &amp; product developer</title>
+  <desc id="d">Profile banner: landing pages, CRM systems, Telegram bots and mini apps. On the right — a terminal with the profile and an ONLINE status.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050706"/><stop offset="1" stop-color="#0A0F0C"/>
@@ -37,9 +37,9 @@
     <circle class="pulse" cx="59" cy="82" r="4.2" fill="#00FF41"/>
     <text x="73" y="86" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3.4" fill="#00FF41">HELLO, I&#8217;M</text>
 
-    <text x="54" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="750" letter-spacing="-1.3" fill="url(#name)">Егор Петров</text>
-    <text x="56" y="184" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#A9BFAE">Веб- и продуктовый разработчик</text>
-    <text x="56" y="210" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#92A99A">Лендинги · CRM-системы · Telegram-боты · мини-приложения</text>
+    <text x="54" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="750" letter-spacing="-1.3" fill="url(#name)">Egor Petrov</text>
+    <text x="56" y="184" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#A9BFAE">Web &amp; product developer</text>
+    <text x="56" y="210" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#92A99A">Landing pages · CRM systems · Telegram bots · mini apps</text>
 
     <g>
       <rect x="56" y="226" width="248" height="30" rx="8" fill="none" stroke="#24402F" stroke-width="1"/>
@@ -76,7 +76,7 @@
       <text x="928" y="78" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.4" fill="#008F2B">SECURE</text>
       <line x1="582" y1="92" x2="930" y2="92" stroke="#24402F" stroke-width="1" opacity="0.6"/>
       <text x="592" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#67FF8E">$</tspan> <tspan fill="#D7E8DB">profile.get()</tspan></text>
-      <text x="592" y="144" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#7A9282">  name:</tspan> <tspan fill="#00FF41">"Егор Петров"</tspan></text>
+      <text x="592" y="144" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#7A9282">  name:</tspan> <tspan fill="#00FF41">"Egor Petrov"</tspan></text>
       <text x="592" y="166" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#7A9282">  role:</tspan> <tspan fill="#00FF41">"web &amp; product developer"</tspan></text>
       <text x="592" y="188" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#7A9282">  focus:</tspan> <tspan fill="#00FF41">"web products &amp; automation"</tspan></text>
       <text x="592" y="216" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#67FF8E">$</tspan> <tspan fill="#D7E8DB">capabilities.list()</tspan></text>

@@ -28,26 +28,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate cards
+      - name: Regenerate the language card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python3 scripts/gen_stats.py
           python3 scripts/gen_langs.py
 
-      # Commits only when the numbers moved. A run that finds both cards
+      # Commits only when the numbers moved. A run that finds the card
       # unchanged exits here and writes nothing.
       - name: Commit if the numbers moved
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- assets/commits-dark.svg assets/commits-light.svg \
-                                 assets/langs-dark.svg assets/langs-light.svg; then
+          if git diff --quiet -- assets/langs-dark.svg assets/langs-light.svg; then
             echo "No change in the data, nothing to do."
             exit 0
           fi
-          git add assets/commits-dark.svg assets/commits-light.svg \
-                  assets/langs-dark.svg assets/langs-light.svg
-          git commit -m "Refresh stats cards"
+          git add assets/langs-dark.svg assets/langs-light.svg
+          git commit -m "Refresh language card"
           git pull --rebase origin main
           git push

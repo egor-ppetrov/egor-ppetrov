@@ -81,7 +81,7 @@ def banner(name: str) -> str:
     p, g, m, b = t["term_bright"], t["term_green"], t["term_muted"], t["term_text"]
     term_lines = "\n".join([
         line(66,  f'<tspan fill="{p}">$</tspan> <tspan fill="{b}">profile.get()</tspan>'),
-        line(88,  f'<tspan fill="{m}">  name:</tspan> <tspan fill="{g}">"Егор Петров"</tspan>'),
+        line(88,  f'<tspan fill="{m}">  name:</tspan> <tspan fill="{g}">"Egor Petrov"</tspan>'),
         line(110, f'<tspan fill="{m}">  role:</tspan> <tspan fill="{g}">"web &amp; product developer"</tspan>'),
         line(132, f'<tspan fill="{m}">  focus:</tspan> <tspan fill="{g}">"web products &amp; automation"</tspan>'),
         line(160, f'<tspan fill="{p}">$</tspan> <tspan fill="{b}">capabilities.list()</tspan>'),
@@ -90,8 +90,8 @@ def banner(name: str) -> str:
     ])
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
-  <title id="t">Егор Петров — веб- и продуктовый разработчик</title>
-  <desc id="d">Баннер профиля: лендинги, CRM-системы, Telegram-боты и мини-приложения. Справа — терминал с профилем и статусом ONLINE.</desc>
+  <title id="t">Egor Petrov — web &amp; product developer</title>
+  <desc id="d">Profile banner: landing pages, CRM systems, Telegram bots and mini apps. On the right — a terminal with the profile and an ONLINE status.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="{t['bg0']}"/><stop offset="1" stop-color="{t['bg1']}"/>
@@ -128,9 +128,9 @@ def banner(name: str) -> str:
     <circle class="pulse" cx="{PX + 3}" cy="{EYEBROW_Y - 4}" r="4.2" fill="{t['green']}"/>
     <text x="{PX + 17}" y="{EYEBROW_Y}" font-family="{MONO}" font-size="11" letter-spacing="3.4" fill="{t['eyebrow']}">HELLO, I&#8217;M</text>
 
-    <text x="{PX - 2}" y="{NAME_Y}" font-family="{SANS}" font-size="56" font-weight="750" letter-spacing="-1.3" fill="url(#name)">Егор Петров</text>
-    <text x="{PX}" y="{TAG_Y}" font-family="{SANS}" font-size="19" fill="{t['tagline']}">Веб- и продуктовый разработчик</text>
-    <text x="{PX}" y="{SUB_Y}" font-family="{SANS}" font-size="13.5" fill="{t['muted']}">Лендинги · CRM-системы · Telegram-боты · мини-приложения</text>
+    <text x="{PX - 2}" y="{NAME_Y}" font-family="{SANS}" font-size="56" font-weight="750" letter-spacing="-1.3" fill="url(#name)">Egor Petrov</text>
+    <text x="{PX}" y="{TAG_Y}" font-family="{SANS}" font-size="19" fill="{t['tagline']}">Web &amp; product developer</text>
+    <text x="{PX}" y="{SUB_Y}" font-family="{SANS}" font-size="13.5" fill="{t['muted']}">Landing pages · CRM systems · Telegram bots · mini apps</text>
 
     <g>
       <rect x="{PX}" y="{AWARD_Y}" width="248" height="30" rx="8" fill="none" stroke="{t['pill_border']}" stroke-width="1"/>

@@ -166,8 +166,8 @@ def card(theme: str, stats: dict) -> str:
         lx += w + 18
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d">
-  <title id="t">Языки по репозиториям</title>
-  <desc id="d">Каждый публичный репозиторий — один голос, разделённый между его языками по размеру файлов.</desc>
+  <title id="t">Languages by repository</title>
+  <desc id="d">Each public repository is one vote, split between its languages by file size.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="{t['bg0']}"/><stop offset="1" stop-color="{t['bg1']}"/>
@@ -183,12 +183,12 @@ def card(theme: str, stats: dict) -> str:
     <rect width="{W}" height="{H}" fill="url(#dots)"/>
 
     <text x="64" y="52" font-family="{MONO}" font-size="11" letter-spacing="3.2" fill="{t['eyebrow']}">STACK</text>
-    <text x="64" y="80" font-family="{SANS}" font-size="21" font-weight="700" letter-spacing="-0.4" fill="{t['text']}">Языки по репозиториям</text>
-    <text x="{W - 64}" y="74" text-anchor="end" font-family="{MONO}" font-size="11" letter-spacing="1.6" fill="{t['muted']}">{stats['repos']} РЕПОЗИТОРИЯ</text>
+    <text x="64" y="80" font-family="{SANS}" font-size="21" font-weight="700" letter-spacing="-0.4" fill="{t['text']}">Languages by repository</text>
+    <text x="{W - 64}" y="74" text-anchor="end" font-family="{MONO}" font-size="11" letter-spacing="1.6" fill="{t['muted']}">{stats['repos']} REPOSITORIES</text>
 
 {chr(10).join(segments)}
 {chr(10).join(legend)}
-    <text x="64" y="{H - 14}" font-family="{MONO}" font-size="10" fill="{t['label']}">каждый репозиторий = 1 голос · по расширениям файлов · обновлено {stats['generated']}</text>
+    <text x="64" y="{H - 14}" font-family="{MONO}" font-size="10" fill="{t['label']}">each repository = 1 vote · by file extension · updated {stats['generated']}</text>
   </g>
   <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="18" fill="none" stroke="{t['border']}" stroke-width="1.5"/>
 </svg>"""
