@@ -41,5 +41,3 @@ for f in "$SRC"/*.md; do
   repo="$(basename "$f" .md)"
   push_readme "$repo" "$f"
 done
-echo
-echo "Note: training already has a detailed README — left untouched on purpose."

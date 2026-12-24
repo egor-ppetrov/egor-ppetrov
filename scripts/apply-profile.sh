@@ -14,10 +14,10 @@
 set -euo pipefail
 
 LOGIN="egor-ppetrov"
-NAME="Егор Петров"
-BIO="Веб- и продуктовый разработчик | Лендинги, CRM, Telegram-боты и мини-приложения | Победитель ИТМО-2026"
+NAME="Egor Petrov"
+BIO="Web & product developer | Landing pages, CRM, Telegram bots and mini apps | ITMO Congress winner 2026"
 BLOG="https://egor-ppetrov.github.io/portfolio/"
-LOCATION="Россия"
+LOCATION="Russia"
 
 DRY_RUN=0
 [[ "${1:-}" == "--dry-run" ]] && DRY_RUN=1
@@ -32,11 +32,11 @@ run() {
 
 # repo|description|topic,topic,topic|homepage (empty homepage = leave as is)
 REPOS=(
-  "portfolio|Сайт-портфолио Егора Петрова: лендинги, CRM, Telegram-боты и мини-приложения для бизнеса|portfolio,personal-website,html,css,javascript,github-pages|https://egor-ppetrov.github.io/portfolio/"
-  "training|«Форма» — PWA-план домашних тренировок с мини-резинкой: техника, дневник питания, замеры и напоминания|pwa,fitness,workout,html,css,javascript,github-pages|https://egor-ppetrov.github.io/training/"
-  "coreline_game_bot|CORELINE — tower-defense в Telegram: 6 этажей, 30 секторов, 7 систем обороны, 5 ролей и боссы|telegram,mini-app,telegram-bot,game,tower-defense,javascript,canvas|"
-  "vr_165_bot|Telegram-бот расписания для классов 5–9: регистрация по классу, события от админа, план на завтра|telegram,telegram-bot,python,aiogram,sqlite,schedule|"
-  "egor-ppetrov|Профиль Егора Петрова: проекты, стек и статистика|github-profile,profile-readme|"
+  "portfolio|Portfolio of Egor Petrov — web developer: landing pages, CRM systems, Telegram bots and mini apps for businesses|portfolio,personal-website,html,css,javascript,github-pages|https://egor-ppetrov.github.io/portfolio/"
+  "training|Forma — PWA workout planner with a mini resistance band: exercises, nutrition diary, measurements and reminders|pwa,fitness,workout,html,css,javascript,github-pages|https://egor-ppetrov.github.io/training/"
+  "coreline_game_bot|CORELINE — tower-defense game inside Telegram: 6 floors, 30 sectors, 7 defense systems, 5 roles and bosses|telegram,mini-app,telegram-bot,game,tower-defense,javascript,canvas|"
+  "vr_165_bot|Telegram bot for a school schedule (grades 5-11): class registration, admin-created events, tomorrow's plan every day at 13:03|telegram,telegram-bot,python,aiogram,sqlite,schedule|"
+  "egor-ppetrov|Egor Petrov — web & product developer: projects, stack and languages|github-profile,profile-readme|"
 )
 
 echo "Profile"
