@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-labelledby="t d">
+  <title id="t">Коммиты за последние 12 месяцев</title>
+  <desc id="d">Всего 15 коммитов в публичных репозиториях за последние 12 месяцев, по месяцам.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050706"/><stop offset="1" stop-color="#0A0F0C"/>
+    </linearGradient>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.05" fill="#00FF41" fill-opacity="0.055"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="248" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="250" fill="url(#bg)"/>
+    <rect width="1000" height="250" fill="url(#dots)"/>
+
+    <text x="64" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3.2" fill="#00FF41">ACTIVITY</text>
+    <text x="64" y="80" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#F3FFF6">Коммиты по месяцам</text>
+
+    <text x="936" y="72" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="750" letter-spacing="-1" fill="#F3FFF6">15</text>
+    <text x="936" y="92" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.6" fill="#92A99A">КОММИТОВ · 12 МЕСЯЦЕВ</text>
+
+    <line x1="64" y1="186" x2="936" y2="186" stroke="#1C2B21" stroke-width="1.5"/>
+      <rect x="80.3" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="100.3" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">янв</text>
+      <rect x="153.0" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="173.0" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">фев</text>
+      <rect x="225.7" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="245.7" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">мар</text>
+      <rect x="298.3" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="318.3" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">апр</text>
+      <rect x="371.0" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="391.0" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">май</text>
+      <rect x="443.7" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="463.7" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">июн</text>
+      <rect x="516.3" y="84.0" width="40" height="102.0" rx="5" fill="#00FF41"/>
+      <text x="536.3" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">июл</text>
+      <text x="536.3" y="75.0" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#C9DCCF">14</text>
+      <rect x="589.0" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="609.0" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">авг</text>
+      <rect x="661.7" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="681.7" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">сен</text>
+      <rect x="734.3" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="754.3" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">окт</text>
+      <rect x="807.0" y="182.0" width="40" height="4.0" rx="5" fill="#223A2B"/>
+      <text x="827.0" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">ноя</text>
+      <rect x="879.7" y="178.7" width="40" height="7.3" rx="5" fill="#223A2B"/>
+      <text x="899.7" y="208" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#5F7666">дек</text>
+      <text x="899.7" y="169.7" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#C9DCCF">1</text>
+    <text x="64" y="236" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#5F7666">публичные репозитории · egor-ppetrov · обновлено 2026-12-24</text>
+  </g>
+  <rect x="1" y="1" width="998" height="248" rx="18" fill="none" stroke="#1E3327" stroke-width="1.5"/>
+</svg>
