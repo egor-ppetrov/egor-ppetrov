@@ -1,0 +1,8 @@
+# Local tooling / OS noise — generated profile cards in assets/ ARE tracked.
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# local visual preview (not part of the profile)
+preview.html

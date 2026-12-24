@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Егор Петров — веб- и продуктовый разработчик</title>
+  <desc id="d">Баннер профиля: лендинги, CRM-системы, Telegram-боты и мини-приложения. Справа — терминал с профилем и статусом ONLINE.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050706"/><stop offset="1" stop-color="#0A0F0C"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9D8C2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00FF41" stop-opacity="0.14"/><stop offset="1" stop-color="#00FF41" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.05" fill="#00FF41" fill-opacity="0.055"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="338" rx="22"/></clipPath>
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="9" stdDeviation="13" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      .caret { animation: blink 1.15s steps(1, end) infinite; }
+      .pulse { animation: pulse 3.6s ease-in-out infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.9; } }
+      @media (prefers-reduced-motion: reduce) { .caret, .pulse { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="340" fill="url(#bg)"/>
+    <rect width="1000" height="340" fill="url(#dots)"/>
+    <ellipse cx="120" cy="-20" rx="400" ry="270" fill="url(#glow)"/>
+    <ellipse cx="940" cy="360" rx="360" ry="240" fill="url(#glow)"/>
+    <rect width="1000" height="2.4" fill="#00FF41" opacity="0.85"/>
+
+    <circle class="pulse" cx="59" cy="82" r="4.2" fill="#00FF41"/>
+    <text x="73" y="86" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="3.4" fill="#00FF41">HELLO, I&#8217;M</text>
+
+    <text x="54" y="144" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="750" letter-spacing="-1.3" fill="url(#name)">Егор Петров</text>
+    <text x="56" y="184" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#A9BFAE">Веб- и продуктовый разработчик</text>
+    <text x="56" y="210" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#92A99A">Лендинги · CRM-системы · Telegram-боты · мини-приложения</text>
+
+    <g>
+      <rect x="56" y="226" width="248" height="30" rx="8" fill="none" stroke="#24402F" stroke-width="1"/>
+      <text x="70" y="246" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.2" fill="#00FF41">◆ ITMO / WINNER / 2026</text>
+    </g>
+
+    <g>
+      <rect x="56.0" y="288" width="105.0" height="28" rx="14.0" fill="#0B120E" stroke="#24402F" stroke-width="1"/>
+      <circle cx="69.0" cy="302.0" r="3" fill="#00FF41"/>
+      <text x="114.5" y="306.1" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#C9DCCF">portfolio</text>
+    </g>
+    <g>
+      <rect x="170.0" y="288" width="164.5" height="28" rx="14.0" fill="#0B120E" stroke="#24402F" stroke-width="1"/>
+      <circle cx="183.0" cy="302.0" r="3" fill="#00FF41"/>
+      <text x="258.2" y="306.1" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#C9DCCF">coreline_game_bot</text>
+    </g>
+    <g>
+      <rect x="343.4" y="288" width="97.5" height="28" rx="14.0" fill="#0B120E" stroke="#24402F" stroke-width="1"/>
+      <circle cx="356.4" cy="302.0" r="3" fill="#00FF41"/>
+      <text x="398.2" y="306.1" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#C9DCCF">training</text>
+    </g>
+    <g>
+      <rect x="450.0" y="288" width="112.4" height="28" rx="14.0" fill="#0B120E" stroke="#24402F" stroke-width="1"/>
+      <circle cx="463.0" cy="302.0" r="3" fill="#00FF41"/>
+      <text x="512.2" y="306.1" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#C9DCCF">vr_165_bot</text>
+    </g>
+
+    <g filter="url(#lift)">
+      <rect x="568" y="56" width="376" height="228" rx="14" fill="#070B08" stroke="#24402F" stroke-width="1"/>
+      <circle cx="588" cy="74" r="4" fill="#3A4A3F"/>
+      <circle cx="604" cy="74" r="4" fill="#3A4A3F"/>
+      <circle cx="620" cy="74" r="4" fill="#008F2B"/>
+      <text x="756" y="78" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="0.8" fill="#7A9282">egor.petrov · ~/portfolio/profile</text>
+      <text x="928" y="78" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="1.4" fill="#008F2B">SECURE</text>
+      <line x1="582" y1="92" x2="930" y2="92" stroke="#24402F" stroke-width="1" opacity="0.6"/>
+      <text x="592" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#67FF8E">$</tspan> <tspan fill="#D7E8DB">profile.get()</tspan></text>
+      <text x="592" y="144" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#7A9282">  name:</tspan> <tspan fill="#00FF41">"Егор Петров"</tspan></text>
+      <text x="592" y="166" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#7A9282">  role:</tspan> <tspan fill="#00FF41">"web &amp; product developer"</tspan></text>
+      <text x="592" y="188" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#7A9282">  focus:</tspan> <tspan fill="#00FF41">"web products &amp; automation"</tspan></text>
+      <text x="592" y="216" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#67FF8E">$</tspan> <tspan fill="#D7E8DB">capabilities.list()</tspan></text>
+      <text x="592" y="274" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#67FF8E">$</tspan> <tspan fill="#D7E8DB">system.status</tspan></text>
+      <text x="592" y="296" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" xml:space="preserve" direction="ltr"><tspan fill="#00FF41">ONLINE · READY_TO_BUILD</tspan> <tspan fill="#D7E8DB">&#9646;</tspan></text>
+      <g><rect x="592.0" y="232" width="35.5" height="22" rx="5" fill="none" stroke="#24402F" stroke-width="1"/><text x="609.8" y="246.8" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#67FF8E">WEB</text></g><g><rect x="634.5" y="232" width="35.5" height="22" rx="5" fill="none" stroke="#24402F" stroke-width="1"/><text x="652.3" y="246.8" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#67FF8E">CRM</text></g><g><rect x="677.1" y="232" width="42.0" height="22" rx="5" fill="none" stroke="#24402F" stroke-width="1"/><text x="698.1" y="246.8" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#67FF8E">BOTS</text></g><g><rect x="726.1" y="232" width="74.6" height="22" rx="5" fill="none" stroke="#24402F" stroke-width="1"/><text x="763.4" y="246.8" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#67FF8E">MINI APPS</text></g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="338" rx="22" fill="none" stroke="#1E3327" stroke-width="1.5"/>
+</svg>
